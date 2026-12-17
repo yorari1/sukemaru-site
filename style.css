@@ -88,3 +88,26 @@ footer {
 
 
 
+
+/* 表（料金・受付時間） */
+.info table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 0.95rem;
+}
+.info th, .info td {
+  border: 1px solid #b9d8c4;
+  padding: 10px 8px;
+  text-align: center;
+}
+.info th {
+  background: #2e8b57;
+  color: #fff;
+  font-weight: bold;
+}
+.info td:first-child {
+  background: #e6f3ec;
+  font-weight: bold;
+}
+.info .closed { color: #c0392b; font-weight: bold; }
